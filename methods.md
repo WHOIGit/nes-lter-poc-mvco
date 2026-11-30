@@ -1,10 +1,14 @@
 # About Martha's Vineyard Coastal Observatory
 
-The Martha's Vineyard Coastal Observatory (MVCO) Air-Sea Interaction Tower (ASIT) is located at 41.325 N, 70.567 W. See https://mvco.whoi.edu/about/ for more site information. Samples were collected in the vicinity of the tower.
+The Martha's Vineyard Coastal Observatory (MVCO) Air-Sea Interaction Tower (ASIT) is located at 41.325 N, 70.567 W. See https://mvco.whoi.edu/about/ for more site information. Samples were collected in the vicinity of the tower. Early in the time series, samples were also collected from along- and cross-shore transects nearby.
+
+Starting in 2003, a monthly water sample has been collected at MVCO. The sample is typically collected using a CTD rosette or bucket during a day trip on a coastal vessel such as the R/V Tioga. Starting in February 2018, 4 of the monthly MVCO water samples per year were collected as part of a larger field sampling campaign during Northeast U.S. Shelf Long-Term Ecological Research project (NES-LTER) quarterly seasonal transect research cruises.
+
+Transect cruise samples can be differentiated from standard coastal day trips using the event number and event number Niskin parameters because they do not contain 'MVCO', but rather the cruise ID unique to that ship and cruise number. NES-LTER transect cruises always occur on a larger ship than is typical for monthly sample collection, however, the same MVCO time series CTD rosette collection, sampling protocol, and anlaysis methods have been used.
 
 # Equipment preparation
 
-New 25 mm Whatman Glass Microfiber Filters (GF/F) (Fisher catalog number 09-874-64) were placed in a 25 ml glass beaker covered with double-layered aluminum foil and combusted at 450 degC for at least 4 hours. GF/Fs were never combusted more than once. Brown polycarbonate sample bottles were filled with 10% hydrochloric acid and soaked for at least 4 hours, then triple-rinsed with water purified using a Millipore Milli-Q lab water system (MilliQ), thoroughly dried, and capped. A freshly acid-washed bottle was used for each sample collected. When circumstances allowed prior to sample filtration, filter funnel cups and frits were soaked in 10% hydrochloric acid and soaked for at least 1 hour, then triple-rinsed with Milli-Q water; otherwise the funnels and frits were triple-rinsed with distilled water and dried.
+New 25 mm Whatman Glass Microfiber Filters (GF/F) (Fisher catalog number 09-874-64) were placed in a 25 ml glass beaker covered with double-layered aluminum foil and combusted at 450 degC for at least 4 hours. GF/Fs were never combusted more than once. Brown polycarbonate sample bottles were filled with 10% hydrochloric acid and soaked for at least 4 hours, then triple-rinsed with water purified using a Millipore Milli-Q lab water system (MilliQ), thoroughly dried, and capped. A freshly acid-washed bottle was used for each sample collected. When circumstances allowed prior to sample filtration, filter funnel cups and frits were soaked in 10% hydrochloric acid for at least 1 hour, then triple-rinsed with Milli-Q water; otherwise the funnels and frits were triple-rinsed with distilled water and dried. Transect cruise samples utilized aluminum foil squares to make packets for sample storage, which were combusted at the same time as GFFs. 
 
 # CTD Rosette Bottle and Bucket Sampling
 
@@ -12,9 +16,11 @@ Samples were collected from the water column at multiple depths using Niskin bot
 
 # Filtering Protocol
 
-For each sample, a known volume was filtered through a combusted GF/F filter under low vacuum suction (~5 in. Hg). Upon filtering completion, using gloves and dedicated clean forceps, each filter was carefully placed into a clean labeled polystyrene petri dish with particle side facing up and placed in a 60 degC drying oven and left overnight, then stored in a desiccator until further processing.
+For each sample, a known volume was filtered through a combusted GF/F filter under low vacuum suction (~5 in. Hg). Upon filtering completion, using gloves and dedicated clean forceps, each filter was carefully placed into a clean labeled polystyrene petri dish with particle side facing up and placed in a 60 degC drying oven and left overnight, then stored in a desiccator until further processing. For transect cruises and MVCO monthly events since 2026, upon filtering completion, each filter was carefully folded in half with particle side facing in and placed in a pre-labeled combusted foil packet. Samples were stored at -80 degC until further processing for analysis.
 
 # Sample Analysis
+
+For samples stored at -80 degC in foil packets, samples were transferred from the freezer to a 60 degC drying oven and left overnight, then stored in a desiccator until further processing.
 
 Wearing gloves on a clean work surface, the samples were folded into a 30 mm ultra clean tin disk (Part no. CE Elantech Inc 25208015) using clean forceps, compressed into a pellet, and stored in a clean polystyrene well plate in a desiccator until analysis.
 
@@ -28,12 +34,10 @@ The lab group made calculations to account for volume filtered and corrected for
 
 We provide columns in the data table to indicate quality for carbon and nitrogen values: 1 good; 2 questionable/suspect; 3 bad; 6 below detection limit; 9 missing data. Samples with a flag of 3 (bad) are provided with a value of NaN. The carbon to nitrogen ratio is set to NaN when the ratio is unable to be calculated (missing data, nitrogen below detection limit, flagged bad values). Factors considered in quality control were magnitude of sample, the carbon to nitrogen ratio, and any additional notes during sample collection or sample analysis. For suspicious samples, CHN analyzer output of carbon and nitrogen peaks were manually inspected by the analytical lab and some peak integrations were manually adjusted.
 
-# Data Cleaning
+# Data Cleaning and Package Assembly
 
 All below detection limit values were set to zero and quality flag set to 6.
-We rounded POC, PON, and the ratio; added ship name and R/V Tioga event number when applicable; and ensured that rows were arranged in chronological order.
-
-# Data package assembly
+We rounded POC, PON, and the ratio; added ship name and R/V Tioga event number when applicable; and ensured that rows were arranged in chronological order. For transect cruises, CTD bottle metadata (time, latitude, longitude, depth) were added from the REST Application Programming Interface (API) of the NES-LTER data system.
 
 Data package assembly with metadata templates was completed in R, with documentation available at https://github.com/WHOIGit/nes-lter-poc-mvco
 
