@@ -53,15 +53,13 @@
     </associatedParty>
     <associatedParty>
       <individualName>
-        <givenName>Kate</givenName>
-        <surName>Morkeski</surName>
+        <givenName>Joanne</givenName>
+        <surName>Koch</surName>
       </individualName>
       <organizationName>Northeast U.S. Shelf LTER</organizationName>
-      <electronicMailAddress>kmorkeski@whoi.edu</electronicMailAddress>
-      <userId directory="https://orcid.org">https://orcid.org/0000-0002-2903-5851</userId>
-      <role>metadataProvider</role>
+      <role>softwareDeveloper</role>
     </associatedParty>
-    <pubDate>2026-11-23</pubDate>
+    <pubDate>2026-12-02</pubDate>
     <abstract>
       <para>Particulate organic carbon and nitrogen are measured from water column bottle and bucket samples taken on Northeast U.S. Shelf Long-Term Ecological Research (NES-LTER) day cruises in the vicinity of the Martha's Vineyard Coastal Observatory (MVCO). Sampling frequency near MVCO is approximately monthly, ongoing since 2012. Samples were filtered and collected on combusted glass fiber filters, pelletized using ultra clean tin disks, and combusted using a Flash EA1112 CHN analyzer to calculate concentrations of particulate organic carbon and particulate organic nitrogen in micromoles per liter. Values are also reported as concentrations in micrograms per liter and carbon to nitrogen molar ratio.
 </para>
@@ -104,10 +102,10 @@
       <geographicCoverage>
         <geographicDescription>NES-LTER Transect</geographicDescription>
         <boundingCoordinates>
-          <westBoundingCoordinate>-70.5657</westBoundingCoordinate>
-          <eastBoundingCoordinate>-70.565</eastBoundingCoordinate>
-          <northBoundingCoordinate>41.325</northBoundingCoordinate>
-          <southBoundingCoordinate>41.3243</southBoundingCoordinate>
+          <westBoundingCoordinate>-70.5861</westBoundingCoordinate>
+          <eastBoundingCoordinate>-70.5626</eastBoundingCoordinate>
+          <northBoundingCoordinate>41.3274</northBoundingCoordinate>
+          <southBoundingCoordinate>41.3125</southBoundingCoordinate>
         </boundingCoordinates>
       </geographicCoverage>
       <temporalCoverage>
@@ -116,7 +114,7 @@
             <calendarDate>2012-11-06</calendarDate>
           </beginDate>
           <endDate>
-            <calendarDate>2022-06-30</calendarDate>
+            <calendarDate>2025-10-23</calendarDate>
           </endDate>
         </rangeOfDates>
       </temporalCoverage>
@@ -136,19 +134,25 @@
 
 The Martha's Vineyard Coastal Observatory (MVCO) Air-Sea Interaction Tower (ASIT) is located at 41.325 N, 70.567 W. See https://mvco.whoi.edu/about/ for more site information. Samples were collected in the vicinity of the tower.
 
+Starting in 2003, a monthly water sample has been collected at MVCO. The sample is typically collected using a CTD rosette or bucket during a day trip on a coastal vessel such as the R/V Tioga. Starting in February 2018, 4 of the monthly MVCO water samples per year were collected as part of a larger field sampling campaign during Northeast U.S. Shelf Long-Term Ecological Research project (NES-LTER) quarterly seasonal transect research cruises.
+
+Transect cruise samples can be differentiated from standard coastal day trips using the event number and event number Niskin parameters because they do not contain 'MVCO', but rather the cruise ID unique to that ship and cruise number. NES-LTER transect cruises always occur on a larger ship than is typical for monthly sample collection, however, the same MVCO time series CTD rosette collection, sampling protocol, and anlaysis methods have been used.
+
 # Equipment preparation
 
-New 25 mm Whatman Glass Microfiber Filters (GF/F) (Fisher catalog number 09-874-64) were placed in a 25 ml glass beaker covered with double-layered aluminum foil and combusted at 450 degC for at least 4 hours. GF/Fs were never combusted more than once. Brown polycarbonate sample bottles were filled with 10% hydrochloric acid and soaked for at least 4 hours, then triple-rinsed with water purified using a Millipore Milli-Q lab water system (MilliQ), thoroughly dried, and capped. A freshly acid-washed bottle was used for each sample collected. When circumstances allowed prior to sample filtration, filter funnel cups and frits were soaked in 10% hydrochloric acid and soaked for at least 1 hour, then triple-rinsed with Milli-Q water; otherwise the funnels and frits were triple-rinsed with distilled water and dried.
+New 25 mm Whatman Glass Microfiber Filters (GF/F) (Fisher catalog number 09-874-64) were placed in a 25 ml glass beaker covered with double-layered aluminum foil and combusted at 450 degC for at least 4 hours. GF/Fs were never combusted more than once. Brown polycarbonate sample bottles were filled with 10% hydrochloric acid and soaked for at least 4 hours, then triple-rinsed with water purified using a Millipore Milli-Q lab water system (MilliQ), thoroughly dried, and capped. A freshly acid-washed bottle was used for each sample collected. When circumstances allowed prior to sample filtration, filter funnel cups and frits were soaked in 10% hydrochloric acid for at least 1 hour, then triple-rinsed with Milli-Q water; otherwise the funnels and frits were triple-rinsed with distilled water and dried. Transect cruise samples utilized aluminum foil squares to make packets for sample storage, which were combusted at the same time as GFFs. 
 
 # CTD Rosette Bottle and Bucket Sampling
 
-Samples were collected from the water column at multiple depths using Niskin bottles on a CTD rosette system. Some samples were collected at the surface with a bucket. In the event_number_niskin field of the data table, MVCO event number is combined with a suffix indicating a bucket sample (_00) or Niskin bottle number (e.g. _01). The depth for bucket samples is 0 m; some surface Niskin samples also have depth recorded as 0 m. For each sample, a clean half liter sample bottle was triple rinsed with sample water and filled. Sample bottles were filled from each Niskin, stored in a cooler, and filtered as soon as possible (within 4 hours). Approximately 10% replicate samples were collected over time to check for sampling precision.
+Samples were collected from the water column at multiple depths using Niskin bottles on a CTD rosette system. Some samples were collected at the surface with a bucket. In the event\_number\_niskin field of the data table, MVCO event number is combined with a suffix indicating a bucket sample (_00) or Niskin bottle number (e.g. _01). The depth for bucket samples is 0 m; some surface Niskin samples also have depth recorded as 0 m. For each sample, a clean half liter sample bottle was triple rinsed with sample water and filled. Sample bottles were filled from each Niskin, stored in a cooler, and filtered as soon as possible (within 4 hours). Approximately 10% replicate samples were collected over time to check for sampling precision.
 
 # Filtering Protocol
 
-For each sample, a known volume was filtered through a combusted GF/F filter under low vacuum suction (~5 in. Hg). Upon filtering completion, using gloves and dedicated clean forceps, each filter was carefully placed into a clean labeled polystyrene petri dish with particle side facing up and placed in a 60 degC drying oven and left overnight, then stored in a desiccator until further processing.
+For each sample, a known volume was filtered through a combusted GF/F filter under low vacuum suction (~5 in. Hg). Upon filtering completion, using gloves and dedicated clean forceps, each filter was carefully placed into a clean labeled polystyrene petri dish with particle side facing up and placed in a 60 degC drying oven and left overnight, then stored in a desiccator until further processing. For transect cruises and MVCO monthly events since 2026, upon filtering completion, each filter was carefully folded in half with particle side facing in and placed in a pre-labeled combusted foil packet. Samples were stored at -80 degC until further processing for analysis.
 
 # Sample Analysis
+
+For samples stored at -80 degC in foil packets, samples were transferred from the freezer to a 60 degC drying oven and left overnight, then stored in a desiccator until further processing.
 
 Wearing gloves on a clean work surface, the samples were folded into a 30 mm ultra clean tin disk (Part no. CE Elantech Inc 25208015) using clean forceps, compressed into a pellet, and stored in a clean polystyrene well plate in a desiccator until analysis.
 
@@ -165,7 +169,8 @@ We provide columns in the data table to indicate quality for carbon and nitrogen
 # Data Cleaning
 
 All below detection limit values were set to zero and quality flag set to 6.
-We rounded POC, PON, and the ratio; added ship name and R/V Tioga event number when applicable; and ensured that rows were arranged in chronological order.
+
+We rounded POC, PON, and the ratio; added ship name and R/V Tioga event number when applicable; and ensured that rows were arranged in chronological order. For transect cruises, CTD bottle metadata (time, latitude, longitude, depth) were added from the REST Application Programming Interface (API) of the NES-LTER data system.
 
 # Data package assembly
 
@@ -330,8 +335,8 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
       <entityDescription>Amount of particulate organic carbon and nitrogen from water column bottle samples taken near the Marthas Vineyard Coastal Observatory</entityDescription>
       <physical>
         <objectName>nes-lter-poc-mvco.csv</objectName>
-        <size unit="bytes">49853</size>
-        <authentication method="MD5">da12edc599408ef5b4f6cafcb8a38152</authentication>
+        <size unit="bytes">58203</size>
+        <authentication method="MD5">64735a8448fb7e1b19e3820ddc793a21</authentication>
         <dataFormat>
           <textFormat>
             <numHeaderLines>1</numHeaderLines>
@@ -395,14 +400,14 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
           </measurementScale>
         </attribute>
         <attribute>
-          <attributeName>cruise_ID</attributeName>
-          <attributeDefinition>Cruise identifer for the R/V Tioga</attributeDefinition>
+          <attributeName>cruise</attributeName>
+          <attributeDefinition>Identifier for research cruise generally including abbreviation for research vessel and voyage number</attributeDefinition>
           <storageType>string</storageType>
           <measurementScale>
             <nominal>
               <nonNumericDomain>
                 <textDomain>
-                  <definition>Cruise identifer for the R/V Tioga</definition>
+                  <definition>Identifier for research cruise generally including abbreviation for research vessel and voyage number</definition>
                 </textDomain>
               </nonNumericDomain>
             </nominal>
@@ -435,8 +440,8 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
               <numericDomain>
                 <numberType>real</numberType>
                 <bounds>
-                  <minimum exclusive="false">41.3243</minimum>
-                  <maximum exclusive="false">41.325</maximum>
+                  <minimum exclusive="false">41.3125</minimum>
+                  <maximum exclusive="false">41.3274</maximum>
                 </bounds>
               </numericDomain>
             </ratio>
@@ -458,8 +463,8 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
               <numericDomain>
                 <numberType>real</numberType>
                 <bounds>
-                  <minimum exclusive="false">-70.5657</minimum>
-                  <maximum exclusive="false">-70.565</maximum>
+                  <minimum exclusive="false">-70.5861</minimum>
+                  <maximum exclusive="false">-70.5626</maximum>
                 </bounds>
               </numericDomain>
             </ratio>
@@ -482,7 +487,7 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
                 <numberType>real</numberType>
                 <bounds>
                   <minimum exclusive="false">0</minimum>
-                  <maximum exclusive="false">15.5</maximum>
+                  <maximum exclusive="false">16.94</maximum>
                 </bounds>
               </numericDomain>
             </ratio>
@@ -514,8 +519,8 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
               <numericDomain>
                 <numberType>real</numberType>
                 <bounds>
-                  <minimum exclusive="false">5.668</minimum>
-                  <maximum exclusive="false">90.013</maximum>
+                  <minimum exclusive="false">0</minimum>
+                  <maximum exclusive="false">107.203</maximum>
                 </bounds>
               </numericDomain>
             </ratio>
@@ -537,7 +542,7 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
               <numericDomain>
                 <numberType>real</numberType>
                 <bounds>
-                  <minimum exclusive="false">0.537</minimum>
+                  <minimum exclusive="false">0</minimum>
                   <maximum exclusive="false">17.32</maximum>
                 </bounds>
               </numericDomain>
@@ -560,8 +565,8 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
               <numericDomain>
                 <numberType>real</numberType>
                 <bounds>
-                  <minimum exclusive="false">68.083</minimum>
-                  <maximum exclusive="false">1081.114</maximum>
+                  <minimum exclusive="false">0</minimum>
+                  <maximum exclusive="false">1287.58</maximum>
                 </bounds>
               </numericDomain>
             </ratio>
@@ -583,7 +588,7 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
               <numericDomain>
                 <numberType>real</numberType>
                 <bounds>
-                  <minimum exclusive="false">7.522</minimum>
+                  <minimum exclusive="false">0</minimum>
                   <maximum exclusive="false">242.592</maximum>
                 </bounds>
               </numericDomain>
@@ -619,7 +624,7 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
         </attribute>
         <attribute>
           <attributeName>C_quality_flag</attributeName>
-          <attributeDefinition>Laboratory quality flag for carbon data</attributeDefinition>
+          <attributeDefinition>Carbon value IODE quality flag primary level with lab flag for value below detection</attributeDefinition>
           <storageType>string</storageType>
           <measurementScale>
             <nominal>
@@ -631,10 +636,14 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
                   </codeDefinition>
                   <codeDefinition>
                     <code>2</code>
-                    <definition>questionable</definition>
+                    <definition>quality not evaluated, not available or unknown</definition>
                   </codeDefinition>
                   <codeDefinition>
                     <code>3</code>
+                    <definition>questionable</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>4</code>
                     <definition>bad</definition>
                   </codeDefinition>
                   <codeDefinition>
@@ -652,7 +661,7 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
         </attribute>
         <attribute>
           <attributeName>N_quality_flag</attributeName>
-          <attributeDefinition>Laboratory quality flag for nitrogen data</attributeDefinition>
+          <attributeDefinition>Nitrogen value IODE quality flag primary level with lab flag for value below detection</attributeDefinition>
           <storageType>string</storageType>
           <measurementScale>
             <nominal>
@@ -664,10 +673,14 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
                   </codeDefinition>
                   <codeDefinition>
                     <code>2</code>
-                    <definition>questionable</definition>
+                    <definition>quality not evaluated, not available or unknown</definition>
                   </codeDefinition>
                   <codeDefinition>
                     <code>3</code>
+                    <definition>questionable</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>4</code>
                     <definition>bad</definition>
                   </codeDefinition>
                   <codeDefinition>
@@ -684,7 +697,7 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
           </measurementScale>
         </attribute>
       </attributeList>
-      <numberOfRecords>430</numberOfRecords>
+      <numberOfRecords>474</numberOfRecords>
     </dataTable>
   </dataset>
   <additionalMetadata>

@@ -12,7 +12,7 @@ New 25 mm Whatman Glass Microfiber Filters (GF/F) (Fisher catalog number 09-874-
 
 # CTD Rosette Bottle and Bucket Sampling
 
-Samples were collected from the water column at multiple depths using Niskin bottles on a CTD rosette system. Some samples were collected at the surface with a bucket. In the event_number_niskin field of the data table, MVCO event number is combined with a suffix indicating a bucket sample (_00) or Niskin bottle number (e.g. _01). The depth for bucket samples is 0 m; some surface Niskin samples also have depth recorded as 0 m. For each sample, a clean half liter sample bottle was triple rinsed with sample water and filled. Sample bottles were filled from each Niskin, stored in a cooler, and filtered as soon as possible (within 4 hours). Approximately 10% replicate samples were collected over time to check for sampling precision.
+Samples were collected from the water column at multiple depths using Niskin bottles on a CTD rosette system. Some samples were collected at the surface with a bucket. In the event\_number\_niskin field of the data table, MVCO event number is combined with a suffix indicating a bucket sample (_00) or Niskin bottle number (e.g. _01). The depth for bucket samples is 0 m; some surface Niskin samples also have depth recorded as 0 m. For each sample, a clean half liter sample bottle was triple rinsed with sample water and filled. Sample bottles were filled from each Niskin, stored in a cooler, and filtered as soon as possible (within 4 hours). Approximately 10% replicate samples were collected over time to check for sampling precision.
 
 # Filtering Protocol
 
