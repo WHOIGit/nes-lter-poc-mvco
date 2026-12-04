@@ -8,7 +8,7 @@ Transect cruise samples can be differentiated from standard coastal day trips us
 
 # Equipment preparation
 
-New 25 mm Whatman Glass Microfiber Filters (GF/F) (Fisher catalog number 09-874-64) were placed in a 25 ml glass beaker covered with double-layered aluminum foil and combusted at 450 degC for at least 4 hours. GF/Fs were never combusted more than once. Brown polycarbonate sample bottles were filled with 10% hydrochloric acid and soaked for at least 4 hours, then triple-rinsed with water purified using a Millipore Milli-Q lab water system (MilliQ), thoroughly dried, and capped. A freshly acid-washed bottle was used for each sample collected. When circumstances allowed prior to sample filtration, filter funnel cups and frits were soaked in 10% hydrochloric acid for at least 1 hour, then triple-rinsed with Milli-Q water; otherwise the funnels and frits were triple-rinsed with distilled water and dried. Transect cruise samples utilized aluminum foil squares to make packets for sample storage, which were combusted at the same time as GFFs. 
+New 25 mm Whatman Glass Microfiber Filters (GF/F) (Fisher catalog number 09-874-64) were placed in a 25 ml glass beaker covered with double-layered aluminum foil and combusted at 450 degC for at least 4 hours. GF/Fs were never combusted more than once. Brown polycarbonate sample bottles were filled with 10% hydrochloric acid and soaked for at least 4 hours, then triple-rinsed with water purified using a Millipore Milli-Q lab water system (MilliQ), thoroughly dried, and capped. A freshly acid-washed bottle was used for each sample collected. When circumstances allowed prior to sample filtration, filter funnel cups and frits were soaked in 10% hydrochloric acid for at least 1 hour, then triple-rinsed with Milli-Q water; otherwise the funnels and frits were triple-rinsed with distilled water and dried. Transect cruise samples utilized aluminum foil squares to make packets for sample storage, which were combusted at the same time as GFFs.
 
 # CTD Rosette Bottle and Bucket Sampling
 
@@ -32,7 +32,11 @@ One or more blanks were collected from each combusted batch of GF/Fs per analysi
 
 The lab group made calculations to account for volume filtered and corrected for blanks. Blank values were inspected, averaged, and subtracted from initial results. If in the event no blanks were analyzed for a batch of samples, blank values were estimated based on adjacent blank values. Blank-corrected molar values were divided by volume filtered for a final concentration in micromoles per liter. Carbon and nitrogen atomic weights were used to calculate mass in micrograms per liter. The carbon to nitrogen ratio is reported as a molar ratio.
 
-We provide columns in the data table to indicate quality for carbon and nitrogen values: 1 good; 2 questionable/suspect; 3 bad; 6 below detection limit; 9 missing data. Samples with a flag of 3 (bad) are provided with a value of NaN. The carbon to nitrogen ratio is set to NaN when the ratio is unable to be calculated (missing data, nitrogen below detection limit, flagged bad values). Factors considered in quality control were magnitude of sample, the carbon to nitrogen ratio, and any additional notes during sample collection or sample analysis. For suspicious samples, CHN analyzer output of carbon and nitrogen peaks were manually inspected by the analytical lab and some peak integrations were manually adjusted.
+We provide columns in the data table to indicate quality for carbon and nitrogen values. These use IODE Primary Level flags 1 good; 2 not evaluated, not available or unknown; 3 questionable/suspect; 4 bad; 9 missing data; as well as, the additional flag of 6 below detection limit (BDL)). Samples with a flag of 4 (bad) are provided with a value of NaN. The carbon to nitrogen ratio is set to NaN when the ratio is unable to be calculated (missing data, nitrogen below detection limit, flagged bad values).
+
+Factors considered in quality control were magnitude of sample, the carbon to nitrogen ratio, and any additional notes during sample collection or sample analysis. Some below detection limit values did not makes sesnse in the context of the sampling conditions and/or C to N ratio. Those samples were flagged as bad as opposed to BDL. Some transect crusies have notably higher C and N values compared to the standard MVCO day trips. These samples were deemed okay because transect sampling occurs on significantly larger ships than the coastal vessels used on day trips. These larger transect ships are able to sample in much rougher conditions leading to more intense resuspension and turbidity (and thus higher C and N concentrations) than we would ever be able to sample on day trips aboard the Tioga or other coastal vessels.
+
+For suspicious samples, CHN analyzer output of carbon and nitrogen peaks were manually inspected by the analytical lab and some peak integrations were manually adjusted.
 
 # Data Cleaning
 
@@ -51,7 +55,7 @@ CE Instruments Flash EA 1112 CHN Analyzer Technical Manual. 1999.
 M. Ehrhardt and W. Koeve. 1999. Determination of particulate organic carbon and nitrogen in Methods of Seawater Analysis (3rd edition), edited by K. Grasshoff, K. Kremling, and M. Ehrhardt. pp 437-444. Wiley. https://doi.org/10.1002/9783527613984.ch17
 
 Sharp, J. H. 1974. Improved analysis for particulate organic carbon and nitrogen from seawater. Limnology and Oceanography, 19, 984-989.
- 
+
 # Related Packages
 
 Event logs from Northeast U.S. Shelf Long Term Ecological Research (NES-LTER) cruises to the Martha's Vineyard Coastal Observatory (MVCO), are in the following package:
@@ -61,7 +65,3 @@ Sosik, H.M., E.T. Crockford, E. Peacock, and J.K. Llopiz. 2025. Event logs from 
 Particulate organic carbon (POC) and nitrogen (PON) from NES-LTER Transect cruises, which cover a larger geographic area of the same region, are in the following package:
 
 Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (POC) and nitrogen (PON) from Northeast U.S. Shelf Long Term Ecological Research (NES-LTER) Transect cruises, ongoing since 2017 ver 3. Environmental Data Initiative. https://doi.org/10.6073/pasta/79463e428673133dd9f7994e54e7daf6 (Accessed 2025-07-21).
-
-
-
-
