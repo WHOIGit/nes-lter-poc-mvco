@@ -59,7 +59,7 @@
       <organizationName>Northeast U.S. Shelf LTER</organizationName>
       <role>softwareDeveloper</role>
     </associatedParty>
-    <pubDate>2026-12-02</pubDate>
+    <pubDate>2026-12-07</pubDate>
     <abstract>
       <para>Particulate organic carbon and nitrogen are measured from water column bottle and bucket samples taken on Northeast U.S. Shelf Long-Term Ecological Research (NES-LTER) day cruises in the vicinity of the Martha's Vineyard Coastal Observatory (MVCO). Sampling frequency near MVCO is approximately monthly, ongoing since 2012. Samples were filtered and collected on combusted glass fiber filters, pelletized using ultra clean tin disks, and combusted using a Flash EA1112 CHN analyzer to calculate concentrations of particulate organic carbon and particulate organic nitrogen in micromoles per liter. Values are also reported as concentrations in micrograms per liter and carbon to nitrogen molar ratio.
 </para>
@@ -100,7 +100,7 @@
     </intellectualRights>
     <coverage>
       <geographicCoverage>
-        <geographicDescription>NES-LTER Transect</geographicDescription>
+        <geographicDescription>Martha's Vineyard Coastal Observatory</geographicDescription>
         <boundingCoordinates>
           <westBoundingCoordinate>-70.5861</westBoundingCoordinate>
           <eastBoundingCoordinate>-70.5626</eastBoundingCoordinate>
@@ -336,7 +336,7 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
       <physical>
         <objectName>nes-lter-poc-mvco.csv</objectName>
         <size unit="bytes">58203</size>
-        <authentication method="MD5">64735a8448fb7e1b19e3820ddc793a21</authentication>
+        <authentication method="MD5">d5c5b9ef0bd44b321485730feb90bbfb</authentication>
         <dataFormat>
           <textFormat>
             <numHeaderLines>1</numHeaderLines>

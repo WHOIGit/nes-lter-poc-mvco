@@ -25,7 +25,7 @@ library(ggplot2)
 Read data table
 
 ```{r}
-poc_mvco <- read.csv(here('nes-lter-poc-mvco_copy20261109_badremoved.csv'))
+poc_mvco <- read.csv(here('nes-lter-poc-mvco_copy20261203_badremoved.csv'))
 ```
 
 Add Tioga cruise number
@@ -231,7 +231,7 @@ make_eml(here(),
          data.table.description='Amount of particulate organic carbon and nitrogen from water column bottle samples taken near the Marthas Vineyard Coastal Observatory',
          data.table.name = 'nes-lter-poc-mvco',
          temporal.coverage = temporal_coverage(data_table$date),
-         geographic.description = "NES-LTER Transect",
+         geographic.description = "Martha's Vineyard Coastal Observatory",
          geographic.coordinates = geographic_coordinates(data_table$latitude, data_table$longitude),
          maintenance.description = "ongoing",
          user.id = "NES",
