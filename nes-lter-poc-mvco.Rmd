@@ -26,6 +26,8 @@ Read data table
 
 ```{r}
 poc_mvco <- read.csv(here('nes-lter-poc-mvco_copy20261203_badremoved.csv'))
+# badremoved refers to tioga samples with possible contamination, newer than all other Tioga samples in this package. Not considered for this version. 
+
 ```
 
 Add Tioga cruise number
@@ -57,8 +59,14 @@ poc_mvco[] <- lapply(poc_mvco, function(x) {
 ```{r}
 
 poc_mvco <- poc_mvco |>
+  mutate(POC_micromolar = case_when(C_quality_flag == 6 ~ 0, TRUE ~ POC_micromolar)) |>
+  mutate(POC_microg_perL = case_when(C_quality_flag == 6 ~ 0, TRUE ~ POC_microg_perL)) |>
   mutate(PON_micromolar = case_when(N_quality_flag == 6 ~ 0, TRUE ~ PON_micromolar)) |>
-  mutate(PON_microg_perL = case_when(N_quality_flag == 6 ~ 0, TRUE ~ PON_microg_perL))
+  mutate(PON_microg_perL = case_when(N_quality_flag == 6 ~ 0, TRUE ~ PON_microg_perL)) |>
+  mutate(POC_micromolar = case_when(C_quality_flag == 4 ~ NaN, TRUE ~ POC_micromolar)) |>
+  mutate(POC_microg_perL = case_when(C_quality_flag == 4 ~ NaN, TRUE ~ POC_microg_perL)) |>
+  mutate(PON_micromolar = case_when(N_quality_flag == 4 ~ NaN, TRUE ~ PON_micromolar)) |>
+  mutate(PON_microg_perL = case_when(N_quality_flag == 4 ~ NaN, TRUE ~ PON_microg_perL)) 
 
 ```
 

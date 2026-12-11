@@ -59,7 +59,7 @@
       <organizationName>Northeast U.S. Shelf LTER</organizationName>
       <role>softwareDeveloper</role>
     </associatedParty>
-    <pubDate>2026-12-07</pubDate>
+    <pubDate>2026-12-11</pubDate>
     <abstract>
       <para>Particulate organic carbon and nitrogen are measured from water column bottle and bucket samples taken on Northeast U.S. Shelf Long-Term Ecological Research (NES-LTER) cruises (majority single day cruises) in the vicinity of the Martha's Vineyard Coastal Observatory (MVCO). Sampling frequency near MVCO is approximately monthly, ongoing since 2012. Samples were filtered and collected on combusted glass fiber filters, pelletized using ultra clean tin disks, and combusted using a Flash EA1112 CHN analyzer to calculate concentrations of particulate organic carbon and particulate organic nitrogen in micromoles per liter. Values are also reported as concentrations in micrograms per liter and carbon to nitrogen molar ratio.
 </para>
@@ -156,7 +156,7 @@ For samples stored at -80 degC in foil packets, samples were transferred from th
 
 Wearing gloves on a clean work surface, the samples were folded into a 30 mm ultra clean tin disk (Part no. CE Elantech Inc 25208015) using clean forceps, compressed into a pellet, and stored in a clean polystyrene well plate in a desiccator until analysis.
 
-Samples were submitted to the Woods Hole Oceanographic Institution's Nutrient Analytical Facility (https://web.whoi.edu/nutrient/current-rates/) where they were analyzed using a Flash EA1112 CHN analyzer with the operational detection limit based on the lowest detectable value of the standard processed with each analyzed batch of samples. The CHN analyzer manufacturer states detection limits of 0.01% or 100 ppm for carbon and nitrogen. The instrument measured organic carbon and nitrogen using 4 pairs of thermal conductivity detectors after high temperature combustion and separation through chemical traps. Certified reference material Acetanilide (Certificate#293514) was combusted with every run and an average recovery was provided with the sample results.
+Samples were submitted to the Woods Hole Oceanographic Institution's Nutrient Analytical Facility (https://web.whoi.edu/nutrient/current-rates/) where they were analyzed using a Flash EA1112 CHN analyzer with the operational detection limit based on the lowest detectable value of the standard processed with each analyzed batch of samples. The CHN analyzer manufacturer states detection limits of 0.01% or 100 ppm for carbon and nitrogen. The instrument measured organic carbon and nitrogen using 4 pairs of thermal conductivity detectors after high temperature combustion and separation through chemical traps. Certified reference material acetanilide (Certificate#293514) was combusted with every run, and an average recovery was provided by the Analytical Facility with the sample results.
 
 One or more blanks were collected from each combusted batch of GF/Fs per analysis batch. Starting in 2012, blanks were taken from the combusted stock beaker of filters, placed in a clean polystyrene labeled petri dish, and placed directly into the dessicator. In 2017, the protocol was updated and some blanks were put on the filter rig to mimic standard filtering protocol before being placed into the clean petri dish, but no liquid was filtered. Blanks were then placed directly into the dessicator. Blanks were pelletized using ultra clean tin disks as for samples.
 
@@ -164,9 +164,9 @@ One or more blanks were collected from each combusted batch of GF/Fs per analysi
 
 The lab group made calculations to account for volume filtered and corrected for blanks. Blank values were inspected, averaged, and subtracted from initial results. If in the event no blanks were analyzed for a batch of samples, blank values were estimated based on adjacent blank values. Blank-corrected molar values were divided by volume filtered for a final concentration in micromoles per liter. Carbon and nitrogen atomic weights were used to calculate mass in micrograms per liter. The carbon to nitrogen ratio is reported as a molar ratio.
 
-We provide columns in the data table to indicate quality for carbon and nitrogen values. These use IODE Primary Level flags 1 good; 2 not evaluated, not available or unknown; 3 questionable/suspect; 4 bad; 9 missing data; as well as, the additional flag of 6 below detection limit (BDL)). Samples with a flag of 4 (bad) are provided with a value of NaN. The carbon to nitrogen ratio is set to NaN when the ratio is unable to be calculated (missing data, nitrogen below detection limit, flagged bad values).
+We provide columns in the data table to indicate quality for carbon and nitrogen values. These use IODE Primary Level flags 1 good; 2 not evaluated, not available or unknown; 3 questionable/suspect; 4 bad; 9 missing data; as well as the additional flag of 6 below detection limit (BDL). Samples with a flag of 4 (bad) are provided with a value of NaN. The carbon to nitrogen ratio is set to NaN when the ratio is unable to be calculated (missing data, nitrogen below detection limit, flagged bad values).
 
-Factors considered in quality control were magnitude of sample, the carbon to nitrogen ratio, and any additional notes during sample collection or sample analysis. Some below detection limit values did not makes sesnse in the context of the sampling conditions and/or C to N ratio. Those samples were flagged as bad as opposed to BDL. Some transect crusies have notably higher C and N values compared to the standard MVCO day trips. These samples were deemed okay because transect sampling occurs on significantly larger ships than the coastal vessels used on day trips. These larger transect ships are able to sample in much rougher conditions leading to more intense resuspension and turbidity (and thus higher C and N concentrations) than we would ever be able to sample on day trips aboard the Tioga or other coastal vessels.
+Factors considered in assigning flags were magnitude of result, the carbon to nitrogen ratio, and any additional notes during sample collection or sample analysis. Some transect crusies have notably higher C and N values compared to the standard MVCO day trips. These samples were deemed acceptable quality because transect sampling occurs on significantly larger ships than the coastal vessels used on day trips. These larger transect ships are able to sample in much rougher conditions than the day boats, so they sometimes sample during events of resuspension and high turbidity that the day boats never encounter.
 
 For suspicious samples, CHN analyzer output of carbon and nitrogen peaks were manually inspected by the analytical lab and some peak integrations were manually adjusted.
 
@@ -335,8 +335,8 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
       <entityDescription>Amount of particulate organic carbon and nitrogen from water column bottle samples taken near the Marthas Vineyard Coastal Observatory</entityDescription>
       <physical>
         <objectName>nes-lter-poc-mvco.csv</objectName>
-        <size unit="bytes">58203</size>
-        <authentication method="MD5">d5c5b9ef0bd44b321485730feb90bbfb</authentication>
+        <size unit="bytes">58056</size>
+        <authentication method="MD5">5f2f56c424875260e05b2be6a5c96130</authentication>
         <dataFormat>
           <textFormat>
             <numHeaderLines>1</numHeaderLines>
@@ -519,8 +519,8 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
               <numericDomain>
                 <numberType>real</numberType>
                 <bounds>
-                  <minimum exclusive="false">0</minimum>
-                  <maximum exclusive="false">107.203</maximum>
+                  <minimum exclusive="false">5.668</minimum>
+                  <maximum exclusive="false">107.202</maximum>
                 </bounds>
               </numericDomain>
             </ratio>
@@ -543,7 +543,7 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
                 <numberType>real</numberType>
                 <bounds>
                   <minimum exclusive="false">0</minimum>
-                  <maximum exclusive="false">17.32</maximum>
+                  <maximum exclusive="false">11.529</maximum>
                 </bounds>
               </numericDomain>
             </ratio>
@@ -565,8 +565,8 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
               <numericDomain>
                 <numberType>real</numberType>
                 <bounds>
-                  <minimum exclusive="false">0</minimum>
-                  <maximum exclusive="false">1287.58</maximum>
+                  <minimum exclusive="false">68.083</minimum>
+                  <maximum exclusive="false">1287.577</maximum>
                 </bounds>
               </numericDomain>
             </ratio>
@@ -589,7 +589,7 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
                 <numberType>real</numberType>
                 <bounds>
                   <minimum exclusive="false">0</minimum>
-                  <maximum exclusive="false">242.592</maximum>
+                  <maximum exclusive="false">161.486</maximum>
                 </bounds>
               </numericDomain>
             </ratio>
