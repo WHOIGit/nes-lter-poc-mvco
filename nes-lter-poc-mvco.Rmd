@@ -66,7 +66,9 @@ poc_mvco <- poc_mvco |>
   mutate(POC_micromolar = case_when(C_quality_flag == 4 ~ NaN, TRUE ~ POC_micromolar)) |>
   mutate(POC_microg_perL = case_when(C_quality_flag == 4 ~ NaN, TRUE ~ POC_microg_perL)) |>
   mutate(PON_micromolar = case_when(N_quality_flag == 4 ~ NaN, TRUE ~ PON_micromolar)) |>
-  mutate(PON_microg_perL = case_when(N_quality_flag == 4 ~ NaN, TRUE ~ PON_microg_perL)) 
+  mutate(PON_microg_perL = case_when(N_quality_flag == 4 ~ NaN, TRUE ~ PON_microg_perL)) |>
+  mutate(C_to_N_molar_ratio = case_when(C_quality_flag == 4 ~ NaN, TRUE ~ C_to_N_molar_ratio)) |>
+  mutate(C_to_N_molar_ratio = case_when(N_quality_flag == 4 ~ NaN, TRUE ~ C_to_N_molar_ratio))  
 
 ```
 

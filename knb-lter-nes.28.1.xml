@@ -335,8 +335,8 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
       <entityDescription>Amount of particulate organic carbon and nitrogen from water column bottle samples taken near the Marthas Vineyard Coastal Observatory</entityDescription>
       <physical>
         <objectName>nes-lter-poc-mvco.csv</objectName>
-        <size unit="bytes">58056</size>
-        <authentication method="MD5">5f2f56c424875260e05b2be6a5c96130</authentication>
+        <size unit="bytes">58019</size>
+        <authentication method="MD5">270e5c0f8a54dffa6242237496e6836b</authentication>
         <dataFormat>
           <textFormat>
             <numHeaderLines>1</numHeaderLines>
@@ -611,8 +611,8 @@ Sosik, H.M., E.T. Crockford, and E. Peacock. 2025. Particulate organic carbon (P
               <numericDomain>
                 <numberType>real</numberType>
                 <bounds>
-                  <minimum exclusive="false">1.536</minimum>
-                  <maximum exclusive="false">17.672</maximum>
+                  <minimum exclusive="false">4.265</minimum>
+                  <maximum exclusive="false">12.925</maximum>
                 </bounds>
               </numericDomain>
             </ratio>
